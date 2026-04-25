@@ -19,12 +19,5 @@ namespace tpmodul9_103082430003.Models
             set => _nim = value;
         }
         public Mahasiswa() { }
-        public Mahasiswa(string nama, string nim)
-        {
-            this.Nama = nama;
-            this.Nim = nim;
-        }
-
-
     }
 }
